@@ -64,16 +64,17 @@ Nothing is written to your graph to show these. Set **Status in Roam** to **Titl
 ### Page settings and stats
 
 The stats icon shows a page's views, upvotes and readers' countries. The settings icon changes its visibility,
-byline, view count, PDF download and collections. Passwords and members stay on roam.pub.
+byline, view count, PDF download and collections. **Pin link** records where you've shared the page's link, so
+roam.pub refuses changes that would break it there. Passwords and members stay on roam.pub.
 
-![The settings pop-up with visibility, byline, view count, PDF download and collections](https://raw.githubusercontent.com/ejqs/roam-publish/main/docs/readme/settings.png)
+![The settings pop-up with visibility, byline, view count, PDF download, collections and a pinned link](https://raw.githubusercontent.com/ejqs/roam-publish/main/docs/readme/settings.png)
 
 ### Dashboard
 
 The globe in Roam's top bar opens your views per day, upvotes, most read pages, pages changed since publishing and
-your collections, for the last 7 or 30 days or all time.
+your collections, for the last 7 or 30 days or all time. Search it to find any published page or block by title.
 
-![The Roam Publish dashboard inside Roam](https://raw.githubusercontent.com/ejqs/roam-publish/main/docs/readme/dashboard.png)
+![The Roam Publish dashboard inside Roam, with search, views per day and most read pages](https://raw.githubusercontent.com/ejqs/roam-publish/main/docs/readme/dashboard.png)
 
 ### Collections
 
